@@ -59,7 +59,3 @@ El proyecto incluye cinco archivos JSON con árboles de diferentes temas:
 - Personajes
 
 Cada árbol contiene al menos 10 respuestas.
-
-## Autores
-
-Proyecto académico desarrollado como parte del curso de programación del Instituto Tecnológico de Costa Rica (TEC).
